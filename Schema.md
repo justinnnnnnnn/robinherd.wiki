@@ -1,5 +1,5 @@
 # Schematics
-`users`
+<h2>`users`</h2>
 | **column name** | **data type** | **details**               |
 |-----------------|---------------|---------------------------|
 | id              | integer       | not null, primary key     |
