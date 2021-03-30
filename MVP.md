@@ -1,23 +1,5 @@
-## `1`
-04/05/2021
-New account creation, login, and guest/demo login to try out the site.
-
-## `2`
-A production README (NB: check out the sample production README)
-
-## `3`
-Hosting on Heroku
-
-## `Features`
-Compelling styling with smooth, bug-free navigation, with seeds to demonstrate the features.
-
-### 
-
-
-### 
-
 MVP List
-Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
+LJ, a Robinhood clone, allows users to find, watch, buy, and sell stocks.
 
 ## 1. Hosting on Heroku (04/05/2021)
 ## 2. New account creation, login, and guest/demo login (04/07/2021 2 days)
