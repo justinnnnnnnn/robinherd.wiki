@@ -16,6 +16,6 @@ LJ, a Robinhood clone, allows users to find, watch, buy, and sell stocks.
 * Display watched stock graphs.
 ## 6. Feature 4	• Asset/Stock Search (04/16/2021, 1 day)
 * Users can search for and research stocks to trade,
-## 7. Production README (04/16/2021, 1 day)
+## 7. Production README (04/17/2021, 1 day)
 
 
