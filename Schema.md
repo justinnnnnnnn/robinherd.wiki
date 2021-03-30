@@ -1,7 +1,8 @@
-<h1>#Schematics</h1>
-<h2>`users`</h2>
+#Schematics
+`users`
+
 | **column name** | **data type** | **details**               |
-|-----------------|---------------|---------------------------|
+|-----------------|:-------------:|--------------------------:|
 | id              | integer       | not null, primary key     |
 | username        | string        | not null, indexed, unique |
 | password_digest | string        | not null                  |
