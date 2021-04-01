@@ -9,8 +9,8 @@
         * `StockIndexItem`
 * `/users/:userId`
    * `ProfileComponent`
-   * `ListingIndex`
-      * `ListingIndexItem`
+   * `OwnedStockIndex`
+      * `OwnedStockIndex`
 * `/Tickers`
     * `TickersIndex`
         * `TickersIndexItem`
