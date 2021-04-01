@@ -1,0 +1,18 @@
+* `/`
+    * `Splash`
+* `/login`
+    * `SessionForm`
+*  `/signup`
+    * `NewUserForm`
+*  `/Dash`
+    * `StockIndex`
+        * `StockIndexItem`
+* `/users/:userId`
+   * `ProfileComponent`
+   * `ListingIndex`
+      * `ListingIndexItem`
+* `/Tickers`
+    * `TickersIndex`
+        * `TickersIndexItem`
+*  `/Ticker/:TickerId`
+   * `StockShow`
